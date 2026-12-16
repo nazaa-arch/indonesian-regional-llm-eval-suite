@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indonesian-regional-llm-eval-suite"
+version = "0.1.0"
+description = "Zero-dependency Python CLI benchmark suite evaluating factual accuracy and code quality of LLMs in Indonesian and regional languages."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Muhammad Naza Firmansyah"}
+]
+
+[project.scripts]
+id-llm-eval = "id_llm_eval.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["id_llm_eval*"]
