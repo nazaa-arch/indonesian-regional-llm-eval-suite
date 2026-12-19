@@ -1,5 +1,7 @@
 # Indonesian & Regional-Language LLM Eval Suite
 
+[![CI](https://github.com/nazaa-arch/indonesian-regional-llm-eval-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/indonesian-regional-llm-eval-suite/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A zero-dependency Python CLI benchmark suite for evaluating **factual accuracy**, **hallucination resistance**, **regional-register adherence**, and **Python code quality** of Large Language Models (LLMs) across **Bahasa Indonesia (`id`)** and Indonesian regional languages: **Basa Jawa (`jv`)**, **Basa Sunda (`su`)**, **Baso Minangkabau (`min`)**, and **Basa Bali (`ban`)**.
 
 ---
